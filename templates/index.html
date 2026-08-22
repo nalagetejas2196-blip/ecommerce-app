@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Product Catalog</h2>
+<div class="grid">
+    {% for p in products %}
+    <div class="product-card">
+        <img src="{{ p.image }}" alt="{{ p.name }}" width="120">
+        <h3>{{ p.name }}</h3>
+        <p>${{ p.price }}</p>
+        <button onclick="alert('Added to cart!')">Add to Cart</button>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

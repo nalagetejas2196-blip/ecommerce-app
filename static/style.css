@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; background: #f8f9fa; margin: 0; }
+.navbar { background: #343a40; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+.navbar a { color: white; margin-left: 15px; text-decoration: none; }
+.container { max-width: 800px; margin: 30px auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.grid { display: flex; gap: 20px; flex-wrap: wrap; }
+.product-card { border: 1px solid #ddd; padding: 15px; border-radius: 6px; text-align: center; width: 200px; }
+input, select, button { padding: 10px; margin: 5px 0; width: 100%; box-sizing: border-box; }
+button { background: #007bff; color: white; border: none; cursor: pointer; border-radius: 4px; }
+button:hover { background: #0056b3; }
